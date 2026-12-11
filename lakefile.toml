@@ -1,0 +1,10 @@
+name = "complete-seqs"
+version = "0.1.0"
+defaultTargets = ["complete-seqs"]
+
+[[lean_lib]]
+name = "CompleteSeqs"
+
+[[lean_exe]]
+name = "complete-seqs"
+root = "Main"
